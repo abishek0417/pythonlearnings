@@ -1,0 +1,8 @@
+studentid,student_name,mark1,mark2,mark3,total,avg,gender,location,DOB,emailid,coursetaken
+2,"m, c",47,44,44,135,45.0,male,Tamilnadu,9/27/24,"p3r,l",python
+3,cdv,34,42,23,99,33.0,male,Tamilnadu,9/27/24,cdv,python
+,,,,,,3,jhhj,23,43,87,153,51.0,male,mumbai,10/10/24,bsajbjk,python
+3,jhhj,23,43,87,153,51.0,male,mumbai,10/10/24,bsajbjk,python
+3,jhhj,23,43,87,153,51.0,male,mumbai,10/10/24,bsajbjk,python
+3,jhhj,23,43,87,153,51.0,male,mumbai,10/10/24,bsajbjk,python
+,,,,

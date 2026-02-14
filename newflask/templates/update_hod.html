@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>updatehod</title>
+</head>
+<body>
+<form action="/updatehod" method="POST">
+  <table>
+       <tr>
+           <td>HOD ID : </td><td><input type="text" value="{{rows[0][0]}}" name="id" readonly></td>
+       </tr>
+        <tr>
+            <td>Enter the name : </td><td><input type="text" value={{rows[0][1]}}  name="hodname"></td>
+        </tr>
+        <tr>
+            <td>Enter the ph_no : </td><td><input type="text" value={{rows[0][2]}} name="hodphno"></td>
+        </tr>
+        <tr><td><input type="submit" value="submit"></td></tr>
+  </table>
+</form>
+
+</body>
+</html>

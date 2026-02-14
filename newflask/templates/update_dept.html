@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>update_dept</title>
+</head>
+<body>
+<form action="/updept" method="POST">
+    <table>
+        <tr>
+            <td>Department ID : </td><td><input type="text" value="{{rows[0][0]}}" name="deptid" readonly></td>
+        </tr>
+        <tr>
+            <td>Enter department name : </td><td><input type="text" value="{{rows[0][1]}}" name="dname"></td>
+        </tr>
+        <tr>
+            <td>Enter hod id : </td><td><input type="text" value="{{rows[0][2]}}" name="did"></td>
+        </tr>
+        <tr><td><input type="submit" value="submit"></td></tr>
+    </table>
+</form>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>student registration</title>
+</head>
+<body>
+<form action="/savetostdtable" method="POST">
+<table>
+
+    <tr><td>Enter the name : </td><td><input type="text" name="sname"></td></tr>
+    <tr><td>Enter the mark1 : </td><td><input type="number" name="mark1"></td></tr>
+    <tr><td>Enter the mark2 : </td><td><input type="number" name="mark2"></td></tr>
+    <tr><td>Enter the mark3 : </td><td><input type="number" name="mark3"></td></tr>
+    <tr><td>enter the department : </td><td><input type="text" name="dept"></td></tr>
+
+
+    <tr>
+        <td><label for="Location">choose a Location</label></td>
+        <td>
+            <select name="Location" id="Location">
+                <option value="Tamilnadu">Tamilnadu</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="kerala">kerala</option>
+                <option value="andhra">andhra</option>
+            </select>
+        </td>
+    </tr>
+
+
+    <tr>
+        <td>select a Gender :</td>
+        <td>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+        </td>
+    </tr>
+
+
+    <tr><td>Enter the DOB : </td><td><input type="date" name="sdate"></td></tr>
+    <tr><td>Enter the phone_no : </td><td><input type="number" name="sphone"></td></tr>
+
+
+    <tr><td><input type="submit" value="submit"></td></tr>
+
+
+</table>
+</form>
+
+</body>
+</html>
